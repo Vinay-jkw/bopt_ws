@@ -1,0 +1,13 @@
+timestamp,robot,cycle,phase,result,elapsed_seconds,detail
+2026-12-22T17:29:03,robot001,1,spawn,create_command_ok,0.00,"[INFO] [1797940743.175631206] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1797940743.376509781] [ros_gz_sim]: Requested creation of entity.
+[INFO] [1797940743.376545741] [ros_gz_sim]: OK creation of entity.
+"
+2026-12-22T17:29:06,robot002,1,spawn,create_command_ok,0.00,"[INFO] [1797940746.590222170] [ros_gz_sim]: Requesting list of world names.
+[INFO] [1797940746.791697673] [ros_gz_sim]: Requested creation of entity.
+[INFO] [1797940746.791737873] [ros_gz_sim]: OK creation of entity.
+"
+2026-12-22T17:33:19,robot001,1,pickup,process_exit_0,249.57,station=Pickup2; returncode=0
+2026-12-22T17:34:53,robot002,1,pickup,process_exit_0,309.01,station=Pickup4; returncode=0
+2026-12-22T17:35:58,robot002,1,drop,failed,64.72,station=Drop6; returncode=0
+2026-12-22T17:35:58,robot001,1,drop,failed,29.72,station=Drop8; returncode=0
